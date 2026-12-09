@@ -8,7 +8,7 @@ Software engineer moving from large-scale distributed job scheduling into **AI i
 
 ## SGLang-Omni & vLLM-Omni
 
-<sub>11 merged PRs</sub>
+<sub>12 merged PRs</sub>
 
 <!-- PRS:START -->
 **Performance**
@@ -26,6 +26,7 @@ Software engineer moving from large-scale distributed job scheduling into **AI i
 
 **Correctness**
 
+- [Restore Qwen2.5-VL M-RoPE positions in LongCat-Image(-Edit) prompt encoding](https://github.com/vllm-project/vllm-omni/pull/11542) <sub>vLLM-Omni</sub>
 - [Repetition-aware sampling on the CUDA path](https://github.com/sgl-project/sglang-omni/pull/2626) <sub>SGLang-Omni · CosyVoice3</sub>
 - [Stop overriding the model's generation-length contract](https://github.com/sgl-project/sglang-omni/pull/2299) <sub>SGLang-Omni · CosyVoice3</sub>
 
