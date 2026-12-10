@@ -8,11 +8,12 @@ Software engineer moving from large-scale distributed job scheduling into **AI i
 
 ## SGLang-Omni & vLLM-Omni
 
-<sub>12 merged PRs</sub>
+<sub>13 merged PRs</sub>
 
 <!-- PRS:START -->
 **Performance**
 
+- [Free VAE encoder activations once consumed](https://github.com/vllm-project/vllm-omni/pull/11310) <sub>vLLM-Omni · Flux3</sub>
 - [Classify the flow DiT attention mask once per forward on FLASH\_ATTN](https://github.com/vllm-project/vllm-omni/pull/9942) <sub>vLLM-Omni · CosyVoice3</sub>
 - [Release the prefill-coalesce hold during decode under a draft](https://github.com/sgl-project/sglang-omni/pull/3938) <sub>SGLang-Omni · Qwen3-ASR</sub>
 - [Evaluate the Qwen3 decoder's prefill one layer at a time](https://github.com/sgl-project/sglang-omni/pull/3414) <sub>SGLang-Omni</sub>
