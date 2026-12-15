@@ -1,8 +1,8 @@
 ## Yucheng Hu
 
-I'm a software engineer with a background in distributed job scheduling. I contribute to [SGLang-Omni](https://github.com/sgl-project/sglang-omni) and [vLLM-Omni](https://github.com/vllm-project/vllm-omni), focusing on inference serving, request scheduling, and GPU performance.
+I’m a software engineer working on distributed systems, with a background in large-scale job scheduling. I’m interested in AI infrastructure, especially inference serving. My recent work includes contributions to [SGLang-Omni](https://github.com/sgl-project/sglang-omni) on request scheduling and inference performance.
 
-[LinkedIn](https://www.linkedin.com/in/yucheng-ryan-hu/) · [Merged PRs](https://github.com/search?q=is%3Apr+author%3Aychu824+is%3Amerged&type=pullrequests) · M.S., Carnegie Mellon University
+[LinkedIn](https://www.linkedin.com/in/yucheng-ryan-hu/) · [Merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aychu824+repo%3Asgl-project%2Fsglang-omni+repo%3Asgl-project%2Fsglang+repo%3Avllm-project%2Fvllm-omni&type=pullrequests) · M.S., Carnegie Mellon University
 
 ### Projects
 
